@@ -45,6 +45,8 @@ The compile, persistence, document, and screenshot entry methods are documented 
 
 ## Run the showcase
 
+[View the published GrantPath showcase](https://miyako.github.io/4d-demo-grantpath-ai/).
+
 ```sh
 cd site
 npm ci

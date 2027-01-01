@@ -2,7 +2,7 @@ name: Deploy showcase to GitHub Pages
 
 on:
   push:
-    branches: [main, miyako-build-grantpath-application]
+    branches: [main]
   workflow_dispatch:
 
 permissions:
