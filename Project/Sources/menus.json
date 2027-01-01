@@ -1,0 +1,58 @@
+{
+  "bars": [
+    {
+      "id": 1,
+      "name": "GrantPath",
+      "items": [
+        { "link": 32001 },
+        { "link": 32002 },
+        { "link": 32003 },
+        { "link": 32004 }
+      ]
+    }
+  ],
+  "menus": [
+    {
+      "link": 32001,
+      "title": ":xliff:Menu_File",
+      "items": [
+        { "title": ":xliff:Menu_ExportAudit", "method": "DOC_ExportAudit" },
+        { "title": "(-", "isSeparator": true },
+        { "title": ":xliff:CommonMenuItemQuit", "shortcutAccel": true, "shortcutKey": "Q", "action": "quit" }
+      ]
+    },
+    {
+      "link": 32002,
+      "title": ":xliff:CommonMenuEdit",
+      "items": [
+        { "title": ":xliff:CommonMenuItemUndo", "shortcutAccel": true, "shortcutKey": "Z", "action": "undo" },
+        { "title": "(-", "isSeparator": true },
+        { "title": ":xliff:CommonMenuItemCut", "shortcutAccel": true, "shortcutKey": "X", "action": "cut" },
+        { "title": ":xliff:CommonMenuItemCopy", "shortcutAccel": true, "shortcutKey": "C", "action": "copy" },
+        { "title": ":xliff:CommonMenuItemPaste", "shortcutAccel": true, "shortcutKey": "V", "action": "paste" },
+        { "title": ":xliff:CommonMenuItemSelectAll", "shortcutAccel": true, "shortcutKey": "A", "action": "selectAll" }
+      ]
+    },
+    {
+      "link": 32003,
+      "title": ":xliff:Menu_View",
+      "items": [
+        { "title": ":xliff:Menu_Dashboard", "method": "NAV_Dashboard", "shortcutAccel": true, "shortcutKey": "1" },
+        { "title": ":xliff:Menu_Applications", "method": "NAV_Applications", "shortcutAccel": true, "shortcutKey": "2" },
+        { "title": ":xliff:Menu_Agreements", "method": "NAV_Agreements", "shortcutAccel": true, "shortcutKey": "3" },
+        { "title": ":xliff:Menu_Payments", "method": "NAV_Payments", "shortcutAccel": true, "shortcutKey": "4" },
+        { "title": "(-", "isSeparator": true },
+        { "title": ":xliff:Menu_Preferences", "method": "APP_OpenPreferences", "shortcutAccel": true, "shortcutKey": "," }
+      ]
+    },
+    {
+      "link": 32004,
+      "title": ":xliff:Menu_Help",
+      "items": [
+        { "title": ":xliff:Menu_Walkthrough", "method": "APP_StartWalkthrough" },
+        { "title": ":xliff:Menu_About", "method": "APP_About" }
+      ]
+    }
+  ]
+}
+

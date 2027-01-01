@@ -1,0 +1,28 @@
+# 4D data, logs, and derived files
+/Data/
+/Logs/
+/DerivedData/
+/Libraries/
+/userPreferences.*/
+/Components/
+
+# 4D compiler output
+/Resources/*.lproj/syntax*.json
+
+# Provisioned 4D tools
+/tools/4dcatalog/
+/tools/4dform/
+/tools/4dlsp/
+/tools/4dcompile-errors/
+/tools/4dlang/
+/tools/4dcli/
+/tools/4dcomponents/
+
+# Showcase build output
+/site/node_modules/
+/site/dist/
+
+# System files
+.DS_Store
+Thumbs.db
+

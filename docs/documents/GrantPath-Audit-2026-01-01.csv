@@ -1,0 +1,6 @@
+eventCode,entityType,entityID,action,actorUserID,occurredAt,reason,correlationID
+"38050A6C22174633848DB8C30242F65E","Applications",1,"application.submitted",1,"2027/01/01","Complete application received before deadline","DEMO-SCENARIO-2027"
+"A261CF16B38E4172B3A8FF86149FDEEF","AssessorAssignments",1,"conflict.declared",1,"2027/01/01","Prior advisory relationship declared","DEMO-SCENARIO-2027"
+"9100A1DC3FA04980B807E575E3632BA4","Applications",1,"panel.approved",1,"2027/01/01","Panel approved award following conflict exclusion","DEMO-SCENARIO-2027"
+"9A9968E3F25D4D759A9D025CF1067069","Payments",1,"payment.requested",1,"2027/01/01","First instalment requested","DEMO-SCENARIO-2027"
+"F9FF217351C94406B09B634B4474CF8F","GrantAgreements",1,"variation.approved",1,"2027/01/01","Acceptance test schedule adjustment","D5AAD13526A140CE80BA48479686487A"

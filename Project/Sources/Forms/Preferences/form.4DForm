@@ -1,0 +1,38 @@
+{
+  "$4d": {"version": "1", "kind": "form"},
+  "windowSizingX": "fixed",
+  "windowSizingY": "fixed",
+  "windowMinWidth": 620,
+  "windowMinHeight": 500,
+  "windowMaxWidth": 620,
+  "windowMaxHeight": 500,
+  "rightMargin": 20,
+  "bottomMargin": 20,
+  "events": ["onLoad"],
+  "windowTitle": "GrantPath Preferences",
+  "destination": "detailScreen",
+  "method": "method.4dm",
+  "pages": [
+    {"objects": {}},
+    {
+      "objects": {
+        "Title": {"type": "text", "left": 28, "top": 24, "width": 430, "height": 38, "text": "Personalise GrantPath", "class": "pageTitle"},
+        "Caption": {"type": "text", "left": 28, "top": 68, "width": 520, "height": 22, "text": "Appearance changes never affect issued documents.", "class": "muted"},
+        "Panel": {"type": "rectangle", "left": 28, "top": 110, "width": 544, "height": 302, "class": "card"},
+        "AppearanceLabel": {"type": "text", "left": 52, "top": 140, "width": 160, "height": 22, "text": "Appearance", "class": "metricLabel"},
+        "Appearance": {"type": "dropdown", "left": 246, "top": 136, "width": 280, "height": 28, "dataSource": "Form.appearance", "choiceList": ["system", "light", "dark"]},
+        "ThemeLabel": {"type": "text", "left": 52, "top": 190, "width": 160, "height": 22, "text": "Theme", "class": "metricLabel"},
+        "Theme": {"type": "dropdown", "left": 246, "top": 186, "width": 280, "height": 28, "dataSource": "Form.themeKey", "choiceList": ["civic", "harbour", "meadow"]},
+        "AccentLabel": {"type": "text", "left": 52, "top": 240, "width": 160, "height": 22, "text": "Accent colour", "class": "metricLabel"},
+        "Accent": {"type": "dropdown", "left": 246, "top": 236, "width": 280, "height": 28, "dataSource": "Form.accentKey", "choiceList": ["teal", "gold", "blue"]},
+        "DensityLabel": {"type": "text", "left": 52, "top": 290, "width": 160, "height": 22, "text": "Information density", "class": "metricLabel"},
+        "Density": {"type": "dropdown", "left": 246, "top": 286, "width": 280, "height": 28, "dataSource": "Form.density", "choiceList": ["comfortable", "compact"]},
+        "LandingLabel": {"type": "text", "left": 52, "top": 340, "width": 160, "height": 22, "text": "Default landing page", "class": "metricLabel"},
+        "Landing": {"type": "dropdown", "left": 246, "top": 336, "width": 280, "height": 28, "dataSource": "Form.landingPage", "choiceList": ["dashboard", "applications", "agreements", "payments"]},
+        "Cancel": {"type": "button", "left": 356, "top": 438, "width": 100, "height": 34, "text": "Cancel", "class": "secondaryButton", "style": "custom", "action": "cancel"},
+        "Save": {"type": "button", "left": 472, "top": 438, "width": 100, "height": 34, "text": "Save", "class": "primaryButton", "style": "custom", "method": "ObjectMethods/Save.4dm", "events": ["onClick"]}
+      }
+    }
+  ]
+}
+

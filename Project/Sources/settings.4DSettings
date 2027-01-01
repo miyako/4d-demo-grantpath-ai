@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<preferences4D>
+  <com.4d>
+    <database>
+      <data>
+        <international collation_locale="en-gb"/>
+      </data>
+      <compiler>
+        <options syntax_file="true" error_file="true"/>
+      </compiler>
+    </database>
+  </com.4d>
+</preferences4D>
+

@@ -1,0 +1,43 @@
+{
+  "$4d": {"version": "1", "kind": "form"},
+  "windowSizingX": "fixed",
+  "windowSizingY": "fixed",
+  "windowMinWidth": 559,
+  "windowMinHeight": 760,
+  "windowMaxWidth": 559,
+  "windowMaxHeight": 760,
+  "rightMargin": 18,
+  "bottomMargin": 18,
+  "events": ["onPrintingDetail"],
+  "windowTitle": "Payment Authorisation",
+  "destination": "detailPrinter",
+  "markerHeader": 0,
+  "markerBody": 760,
+  "method": "method.4dm",
+  "pages": [
+    {"objects": {}},
+    {
+      "objects": {
+        "Band": {"type": "rectangle", "left": 0, "top": 0, "width": 559, "height": 106, "fill": "#0B2532", "borderStyle": "none"},
+        "Brand": {"type": "text", "left": 28, "top": 22, "width": 170, "height": 26, "text": "GRANTPATH", "stroke": "#FFFFFF", "fontSize": 18, "fontWeight": "bold"},
+        "DocNumber": {"type": "input", "left": 330, "top": 24, "width": 201, "height": 24, "dataSource": "Form.documentNumber", "stroke": "#FFFFFF", "fontSize": 11, "textAlign": "right", "enterable": false, "borderStyle": "none"},
+        "DocTitle": {"type": "input", "left": 28, "top": 56, "width": 503, "height": 32, "dataSource": "Form.documentTitle", "stroke": "#D7EBEF", "fontSize": 18, "fontWeight": "bold", "enterable": false, "borderStyle": "none"},
+        "StatusCard": {"type": "rectangle", "left": 28, "top": 140, "width": 503, "height": 144, "class": "card"},
+        "StatusLabel": {"type": "text", "left": 50, "top": 166, "width": 110, "height": 18, "text": "STATUS", "class": "metricLabel"},
+        "Status": {"type": "input", "left": 50, "top": 192, "width": 154, "height": 34, "dataSource": "Form.status", "class": "pillWarn", "textAlign": "center", "enterable": false, "borderStyle": "none"},
+        "AmountLabel": {"type": "text", "left": 326, "top": 166, "width": 150, "height": 18, "text": "PAYMENT AMOUNT", "class": "metricLabel"},
+        "Amount": {"type": "input", "left": 306, "top": 192, "width": 196, "height": 38, "dataSource": "Form.amount", "format": "£###,###,##0", "class": "metricValue", "enterable": false, "borderStyle": "none"},
+        "OrganisationLabel": {"type": "text", "left": 28, "top": 324, "width": 130, "height": 18, "text": "RECIPIENT", "class": "eyebrow"},
+        "Organisation": {"type": "input", "left": 28, "top": 348, "width": 503, "height": 30, "dataSource": "Form.organisation", "class": "sectionTitle", "enterable": false, "borderStyle": "none"},
+        "ProjectLabel": {"type": "text", "left": 28, "top": 402, "width": 130, "height": 18, "text": "PROJECT", "class": "eyebrow"},
+        "Project": {"type": "input", "left": 28, "top": 426, "width": 503, "height": 38, "dataSource": "Form.projectTitle", "class": "sectionTitle", "enterable": false, "borderStyle": "none"},
+        "MilestoneLabel": {"type": "text", "left": 28, "top": 490, "width": 130, "height": 18, "text": "MILESTONE", "class": "eyebrow"},
+        "Milestone": {"type": "input", "left": 28, "top": 514, "width": 503, "height": 30, "dataSource": "Form.milestone", "enterable": false, "borderStyle": "none"},
+        "GateLabel": {"type": "text", "left": 28, "top": 580, "width": 180, "height": 18, "text": "CONTROL OUTCOME", "class": "eyebrow"},
+        "BlockReason": {"type": "input", "left": 28, "top": 606, "width": 503, "height": 78, "dataSource": "Form.blockReason", "enterable": false, "borderStyle": "none", "multiline": true, "wordwrap": true},
+        "Footer": {"type": "text", "left": 28, "top": 724, "width": 503, "height": 18, "text": "Release requires milestone, programme and finance controls to pass.", "class": "muted", "textAlign": "center"}
+      }
+    }
+  ]
+}
+

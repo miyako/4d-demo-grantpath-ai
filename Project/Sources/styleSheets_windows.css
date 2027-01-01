@@ -1,0 +1,9 @@
+@media (form-theme: fluent-ui) {
+	.primaryButton {
+		borderRadius: 4;
+	}
+	.card {
+		borderRadius: 6;
+	}
+}
+

@@ -1,0 +1,99 @@
+{
+  "$4d": {"version": "1", "kind": "form"},
+  "windowSizingX": "variable",
+  "windowSizingY": "variable",
+  "windowMinWidth": 1180,
+  "windowMinHeight": 720,
+  "windowMaxWidth": 32767,
+  "windowMaxHeight": 32767,
+  "rightMargin": 0,
+  "bottomMargin": 0,
+  "events": ["onLoad", "onResize"],
+  "windowTitle": "GrantPath - Civic Futures Foundation",
+  "destination": "detailScreen",
+  "method": "method.4dm",
+  "pages": [
+    {"objects": {}},
+    {
+      "objects": {
+        "Background": {"type": "rectangle", "left": 0, "top": 0, "width": 1410, "height": 838, "class": "appSurface", "sizingX": "grow", "sizingY": "grow"},
+        "Sidebar": {"type": "rectangle", "left": 0, "top": 0, "width": 232, "height": 838, "class": "sidebar", "sizingY": "grow"},
+        "BrandMark": {"type": "picture", "left": 24, "top": 24, "width": 48, "height": 48, "dataSource": "File(\"/RESOURCES/brand/grantpath-mark.svg\")", "pictureFormat": "proportionalCenter"},
+        "Brand": {"type": "text", "left": 84, "top": 26, "width": 124, "height": 26, "text": "GrantPath", "class": "sidebarTitle"},
+        "BrandCaption": {"type": "text", "left": 84, "top": 53, "width": 124, "height": 32, "text": ":xliff:App_Subtitle", "class": "sidebarCaption"},
+        "NavDashboard": {"type": "button", "left": 18, "top": 118, "width": 196, "height": 38, "text": ":xliff:Nav_Dashboard", "class": "navActive", "style": "custom", "method": "ObjectMethods/NavDashboard.4dm", "events": ["onClick"]},
+        "NavApplications": {"type": "button", "left": 18, "top": 164, "width": 196, "height": 38, "text": ":xliff:Nav_Applications", "class": "navButton", "style": "custom", "method": "ObjectMethods/NavApplications.4dm", "events": ["onClick"]},
+        "NavAgreements": {"type": "button", "left": 18, "top": 210, "width": 196, "height": 38, "text": ":xliff:Nav_Agreements", "class": "navButton", "style": "custom", "method": "ObjectMethods/NavAgreements.4dm", "events": ["onClick"]},
+        "NavPayments": {"type": "button", "left": 18, "top": 256, "width": 196, "height": 38, "text": ":xliff:Nav_Payments", "class": "navButton", "style": "custom", "method": "ObjectMethods/NavPayments.4dm", "events": ["onClick"]},
+        "NavAudit": {"type": "button", "left": 18, "top": 302, "width": 196, "height": 38, "text": ":xliff:Nav_Audit", "class": "navButton", "style": "custom", "method": "ObjectMethods/NavAudit.4dm", "events": ["onClick"]},
+        "Walkthrough": {"type": "button", "left": 18, "top": 754, "width": 196, "height": 34, "text": "Guided walkthrough", "class": "secondaryButton", "style": "custom", "sizingY": "move", "method": "ObjectMethods/Walkthrough.4dm", "events": ["onClick"]},
+        "Eyebrow": {"type": "text", "left": 266, "top": 28, "width": 650, "height": 18, "text": ":xliff:Dashboard_Eyebrow", "class": "eyebrow"},
+        "PageTitle": {"type": "input", "left": 266, "top": 50, "width": 620, "height": 38, "dataSource": "Form.sectionTitle", "class": "pageTitle", "enterable": false, "borderStyle": "none"},
+        "Description": {"type": "text", "left": 266, "top": 92, "width": 620, "height": 22, "text": ":xliff:Dashboard_Description", "class": "muted"},
+        "Search": {"type": "input", "left": 930, "top": 48, "width": 430, "height": 34, "dataSource": "Form.searchText", "placeholder": ":xliff:Dashboard_Search", "borderStyle": "solid", "borderRadius": 8, "method": "ObjectMethods/Search.4dm", "events": ["onAfterEdit"], "sizingX": "move"},
+
+        "CardBudget": {"type": "rectangle", "left": 266, "top": 132, "width": 244, "height": 92, "class": "card"},
+        "LabelBudget": {"type": "text", "left": 284, "top": 151, "width": 118, "height": 18, "text": ":xliff:Dashboard_Budget", "class": "metricLabel"},
+        "ValueBudget": {"type": "input", "left": 330, "top": 173, "width": 160, "height": 34, "dataSource": "Form.metrics.roundBudget", "format": "£###,###,##0", "class": "metricValue", "enterable": false, "borderStyle": "none"},
+        "CardCommitted": {"type": "rectangle", "left": 526, "top": 132, "width": 244, "height": 92, "class": "card"},
+        "LabelCommitted": {"type": "text", "left": 544, "top": 151, "width": 118, "height": 18, "text": ":xliff:Dashboard_Committed", "class": "metricLabel"},
+        "ValueCommitted": {"type": "input", "left": 590, "top": 173, "width": 160, "height": 34, "dataSource": "Form.metrics.committed", "format": "£###,###,##0", "class": "metricValue", "enterable": false, "borderStyle": "none"},
+        "CardEligible": {"type": "rectangle", "left": 786, "top": 132, "width": 244, "height": 92, "class": "card"},
+        "LabelEligible": {"type": "text", "left": 804, "top": 151, "width": 118, "height": 18, "text": ":xliff:Dashboard_Eligible", "class": "metricLabel"},
+        "ValueEligible": {"type": "input", "left": 850, "top": 173, "width": 160, "height": 34, "dataSource": "Form.metrics.eligible", "class": "metricValue", "enterable": false, "borderStyle": "none"},
+        "CardBlocked": {"type": "rectangle", "left": 1046, "top": 132, "width": 314, "height": 92, "class": "card", "sizingX": "move"},
+        "LabelBlocked": {"type": "text", "left": 1064, "top": 151, "width": 160, "height": 18, "text": ":xliff:Dashboard_Blocked", "class": "metricLabel", "sizingX": "move"},
+        "ValueBlocked": {"type": "input", "left": 1180, "top": 173, "width": 160, "height": 34, "dataSource": "Form.metrics.blockedPayments", "class": "metricValue", "enterable": false, "borderStyle": "none", "sizingX": "move"},
+
+        "RegisterTitle": {"type": "text", "left": 266, "top": 250, "width": 400, "height": 24, "text": ":xliff:Dashboard_Register", "class": "sectionTitle"},
+        "Register": {
+          "type": "listbox", "left": 266, "top": 282, "width": 748, "height": 330, "sizingY": "grow",
+          "class": "dataGrid", "listboxType": "collection", "dataSource": "Form.rows", "selectionMode": "single",
+          "currentItemSource": "Form.selected", "currentItemPositionSource": "Form.selectedPosition",
+          "rowHeight": "34px", "resizingMode": "legacy", "verticalAlign": "middle", "scrollbarHorizontal": "hidden",
+          "method": "ObjectMethods/Register.4dm", "events": ["onSelectionChange", "onDoubleClick"],
+          "columns": [
+            {"name": "Reference", "dataSource": "This.reference", "width": 114, "minWidth": 100, "truncateMode": "none", "enterable": false, "header": {"name": "ReferenceHeader", "text": "Reference"}},
+            {"name": "Title", "dataSource": "This.title", "width": 218, "minWidth": 170, "truncateMode": "none", "enterable": false, "header": {"name": "TitleHeader", "text": "Project"}},
+            {"name": "Party", "dataSource": "This.party", "width": 176, "minWidth": 140, "truncateMode": "none", "enterable": false, "header": {"name": "PartyHeader", "text": "Organisation"}},
+            {"name": "Status", "dataSource": "This.status", "width": 98, "minWidth": 86, "truncateMode": "none", "enterable": false, "header": {"name": "StatusHeader", "text": "Status"}},
+            {"name": "Amount", "dataSource": "This.amount", "width": 126, "minWidth": 110, "truncateMode": "none", "enterable": false, "format": "£###,###,##0", "textAlign": "right", "header": {"name": "AmountHeader", "text": "Amount", "textAlign": "right"}}
+          ]
+        },
+        "Inspector": {"type": "rectangle", "left": 1032, "top": 250, "width": 328, "height": 362, "class": "inspector", "sizingX": "move", "sizingY": "grow"},
+        "InspectorTitle": {"type": "text", "left": 1052, "top": 270, "width": 270, "height": 24, "text": ":xliff:Dashboard_Inspector", "class": "sectionTitle", "sizingX": "move"},
+        "InspectorReference": {"type": "input", "left": 1052, "top": 310, "width": 286, "height": 24, "dataSource": "Form.selected.reference", "class": "eyebrow", "enterable": false, "borderStyle": "none", "sizingX": "move"},
+        "InspectorName": {"type": "input", "left": 1052, "top": 342, "width": 286, "height": 52, "dataSource": "Form.selected.title", "class": "sectionTitle", "enterable": false, "borderStyle": "none", "multiline": true, "wordwrap": true, "sizingX": "move"},
+        "InspectorParty": {"type": "input", "left": 1052, "top": 404, "width": 286, "height": 36, "dataSource": "Form.selected.party", "class": "muted", "enterable": false, "borderStyle": "none", "multiline": true, "sizingX": "move"},
+        "InspectorStatus": {"type": "input", "left": 1052, "top": 454, "width": 132, "height": 26, "dataSource": "Form.selected.status", "class": "pillGood", "enterable": false, "borderStyle": "none", "textAlign": "center", "sizingX": "move"},
+        "InspectorDetail": {"type": "input", "left": 1052, "top": 494, "width": 286, "height": 50, "dataSource": "Form.selected.detail", "class": "muted", "enterable": false, "borderStyle": "none", "multiline": true, "wordwrap": true, "sizingX": "move"},
+        "OpenAction": {"type": "button", "left": 1052, "top": 560, "width": 132, "height": 34, "text": "Open record", "class": "primaryButton", "style": "custom", "sizingX": "move"},
+        "PrintAction": {"type": "button", "left": 1202, "top": 560, "width": 136, "height": 34, "text": "Create PDF", "class": "secondaryButton", "style": "custom", "sizingX": "move", "method": "ObjectMethods/PrintAction.4dm", "events": ["onClick"]},
+
+        "ExceptionsTitle": {"type": "text", "left": 266, "top": 638, "width": 360, "height": 22, "text": ":xliff:Dashboard_Exceptions", "class": "sectionTitle", "sizingY": "move"},
+        "Exceptions": {
+          "type": "listbox", "left": 266, "top": 668, "width": 530, "height": 126, "sizingY": "move",
+          "class": "dataGrid", "listboxType": "collection", "dataSource": "Form.exceptions", "rowHeight": "30px",
+          "resizingMode": "legacy", "scrollbarHorizontal": "hidden",
+          "columns": [
+            {"name": "ExceptionReference", "dataSource": "This.reference", "width": 120, "minWidth": 110, "truncateMode": "none", "enterable": false, "header": {"text": "Reference"}},
+            {"name": "ExceptionTitle", "dataSource": "This.title", "width": 186, "minWidth": 160, "truncateMode": "none", "enterable": false, "header": {"text": "Record"}},
+            {"name": "ExceptionReason", "dataSource": "This.reason", "width": 208, "minWidth": 190, "truncateMode": "none", "enterable": false, "header": {"text": "Reason"}}
+          ]
+        },
+        "ActivityTitle": {"type": "text", "left": 824, "top": 638, "width": 360, "height": 22, "text": ":xliff:Dashboard_Activity", "class": "sectionTitle", "sizingY": "move"},
+        "Activity": {
+          "type": "listbox", "left": 824, "top": 668, "width": 536, "height": 126, "sizingY": "move", "sizingX": "grow",
+          "class": "dataGrid", "listboxType": "collection", "dataSource": "Form.activity", "rowHeight": "30px",
+          "resizingMode": "legacy", "scrollbarHorizontal": "hidden",
+          "columns": [
+            {"name": "ActivityAction", "dataSource": "This.actionKey", "width": 140, "minWidth": 120, "truncateMode": "none", "enterable": false, "header": {"text": "Action"}},
+            {"name": "ActivityEntity", "dataSource": "This.entityType", "width": 120, "minWidth": 100, "truncateMode": "none", "enterable": false, "header": {"text": "Entity"}},
+            {"name": "ActivityReason", "dataSource": "This.reason", "width": 260, "minWidth": 220, "truncateMode": "none", "enterable": false, "header": {"text": "Reason"}}
+          ]
+        }
+      }
+    }
+  ]
+}
+

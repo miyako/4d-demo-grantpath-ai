@@ -1,0 +1,36 @@
+{
+  "$4d": {"version": "1", "kind": "form"},
+  "windowSizingX": "fixed",
+  "windowSizingY": "fixed",
+  "windowMinWidth": 760,
+  "windowMinHeight": 600,
+  "windowMaxWidth": 760,
+  "windowMaxHeight": 600,
+  "rightMargin": 20,
+  "bottomMargin": 20,
+  "events": ["onLoad"],
+  "windowTitle": "GrantPath Guided Walkthrough",
+  "destination": "detailScreen",
+  "method": "method.4dm",
+  "pages": [
+    {"objects": {}},
+    {
+      "objects": {
+        "Hero": {"type": "picture", "left": 28, "top": 22, "width": 704, "height": 204, "dataSource": "File(\"/RESOURCES/brand/community-pathways.svg\")", "pictureFormat": "proportionalCenter"},
+        "Title": {"type": "input", "left": 40, "top": 248, "width": 660, "height": 34, "dataSource": "Form.title", "class": "pageTitle", "enterable": false, "borderStyle": "none"},
+        "Steps": {
+          "type": "listbox", "left": 40, "top": 300, "width": 660, "height": 210,
+          "listboxType": "collection", "dataSource": "Form.steps", "rowHeight": "48px", "resizingMode": "legacy", "selectionMode": "single",
+          "class": "dataGrid", "scrollbarHorizontal": "hidden",
+          "columns": [
+            {"name": "StepNo", "dataSource": "This.number", "width": 60, "minWidth": 50, "truncateMode": "none", "enterable": false, "header": {"text": "Step"}},
+            {"name": "StepTitle", "dataSource": "This.title", "width": 190, "minWidth": 170, "truncateMode": "none", "enterable": false, "header": {"text": "Workflow"}},
+            {"name": "StepBody", "dataSource": "This.body", "width": 394, "minWidth": 360, "truncateMode": "none", "enterable": false, "wordwrap": true, "header": {"text": "What to verify"}}
+          ]
+        },
+        "Close": {"type": "button", "left": 600, "top": 536, "width": 100, "height": 34, "text": "Close", "class": "primaryButton", "style": "custom", "action": "cancel"}
+      }
+    }
+  ]
+}
+

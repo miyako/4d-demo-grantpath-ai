@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420">
+  <rect width="900" height="420" rx="30" fill="#EAF4F3"/>
+  <path d="M84 330c138-5 176-157 312-159 132-2 173 123 313 71 44-16 73-49 108-99" fill="none" stroke="#167B85" stroke-width="26" stroke-linecap="round"/>
+  <path d="M83 329c140-7 183-93 306-90 132 4 186 79 315 28" fill="none" stroke="#F6C85F" stroke-width="8" stroke-linecap="round" stroke-dasharray="2 26"/>
+  <g fill="#0B2532">
+    <circle cx="88" cy="329" r="27"/>
+    <circle cx="395" cy="171" r="27"/>
+    <circle cx="706" cy="241" r="27"/>
+    <circle cx="818" cy="143" r="27"/>
+  </g>
+  <g fill="#fff">
+    <path d="M74 329h28M88 315v28" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+    <path d="M382 178l13-20 13 20z"/>
+    <rect x="695" y="230" width="22" height="22" rx="5"/>
+    <path d="M808 143l8 8 14-18" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="84" y="72" font-family="system-ui,sans-serif" font-size="34" font-weight="700" fill="#0B2532">Every award has a path.</text>
+  <text x="84" y="111" font-family="system-ui,sans-serif" font-size="18" fill="#315866">GrantPath keeps every decision, condition and payment accountable.</text>
+</svg>
+

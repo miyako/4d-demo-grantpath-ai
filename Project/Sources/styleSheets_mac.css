@@ -1,0 +1,9 @@
+@media (form-theme: liquid-glass) {
+	.primaryButton {
+		borderRadius: 9;
+	}
+	.card {
+		borderRadius: 12;
+	}
+}
+

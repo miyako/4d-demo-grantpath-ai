@@ -1,0 +1,53 @@
+{
+	"success": true,
+	"passed": 9,
+	"failed": 0,
+	"cases": [
+		{
+			"name": "Eligibility boundary",
+			"passed": true,
+			"detail": "Complete in-range application is eligible"
+		},
+		{
+			"name": "Conflict exclusion",
+			"passed": true,
+			"detail": "Conflicted assessor cannot submit scores"
+		},
+		{
+			"name": "Weighted scoring",
+			"passed": true,
+			"detail": "Conflict-free weighted scores produce a ranking value"
+		},
+		{
+			"name": "Budget ceiling",
+			"passed": true,
+			"detail": "Award commitments cannot exceed round budget"
+		},
+		{
+			"name": "Milestone payment gate",
+			"passed": true,
+			"detail": "Incomplete agreement documents block release"
+		},
+		{
+			"name": "Approval segregation",
+			"passed": true,
+			"detail": "Programme and finance approvers are distinct"
+		},
+		{
+			"name": "Agreement versioning",
+			"passed": true,
+			"detail": "Variation creates a new immutable agreement version"
+		},
+		{
+			"name": "Audit completeness",
+			"passed": true,
+			"detail": "Every audit event carries a reason"
+		},
+		{
+			"name": "Seed idempotence",
+			"passed": true,
+			"detail": "Second seed run does not duplicate the dataset"
+		}
+	],
+	"generatedAt": "2027/01/01"
+}

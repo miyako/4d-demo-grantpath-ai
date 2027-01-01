@@ -1,0 +1,148 @@
+.appSurface {
+	fill: automatic;
+	stroke: automatic;
+}
+
+.sidebar {
+	fill: #0B2532;
+	borderStyle: none;
+}
+
+.sidebarTitle {
+	stroke: #FFFFFF;
+	fontSize: 20;
+	fontWeight: bold;
+}
+
+.sidebarCaption {
+	stroke: #9FC6CF;
+	fontSize: 11;
+}
+
+.navButton {
+	stroke: #D7EBEF;
+	fontSize: 14;
+	textAlign: left;
+}
+
+.navActive {
+	fill: #17495B;
+	stroke: #FFFFFF;
+	fontWeight: bold;
+	borderStyle: none;
+	borderRadius: 8;
+}
+
+.eyebrow {
+	stroke: #167B85;
+	fontSize: 11;
+	fontWeight: bold;
+}
+
+.pageTitle {
+	stroke: automatic;
+	fontSize: 28;
+	fontWeight: bold;
+}
+
+.muted {
+	stroke: automaticAlternate;
+	fontSize: 12;
+}
+
+.card {
+	fill: automatic;
+	stroke: #D9E3E5;
+	borderStyle: solid;
+	borderRadius: 10;
+}
+
+.metricValue {
+	stroke: automatic;
+	fontSize: 24;
+	fontWeight: bold;
+	textAlign: right;
+}
+
+.metricLabel {
+	stroke: automaticAlternate;
+	fontSize: 11;
+}
+
+.sectionTitle {
+	stroke: automatic;
+	fontSize: 16;
+	fontWeight: bold;
+}
+
+.pillGood {
+	fill: #DDF4E8;
+	stroke: #14643C;
+	borderStyle: none;
+	borderRadius: 10;
+}
+
+.pillWarn {
+	fill: #FFF1D6;
+	stroke: #8A4B08;
+	borderStyle: none;
+	borderRadius: 10;
+}
+
+.primaryButton {
+	fill: #167B85;
+	stroke: #FFFFFF;
+	fontSize: 13;
+	fontWeight: bold;
+	textAlign: center;
+	borderStyle: none;
+	borderRadius: 7;
+}
+
+.secondaryButton {
+	fill: automatic;
+	stroke: #167B85;
+	fontSize: 13;
+	fontWeight: bold;
+	textAlign: center;
+	borderStyle: solid;
+	borderRadius: 7;
+}
+
+.dataGrid {
+	fill: automatic;
+	alternateFill: automaticAlternate;
+	stroke: automatic;
+	fontSize: 12;
+	verticalAlign: middle;
+}
+
+.inspector {
+	fill: #F1F7F7;
+	stroke: #C9DCDD;
+	borderStyle: solid;
+	borderRadius: 10;
+}
+
+@media (prefers-color-scheme: dark) {
+	.sidebar {
+		fill: #071B24;
+	}
+	.inspector {
+		fill: #132A33;
+		stroke: #2E4A55;
+	}
+	.card {
+		fill: #10242C;
+		stroke: #2E4A55;
+	}
+	.pillGood {
+		fill: #173B2C;
+		stroke: #8DDEB2;
+	}
+	.pillWarn {
+		fill: #3A2A13;
+		stroke: #F2C16D;
+	}
+}
+
