@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en" target-language="ja" datatype="plaintext" original="GrantPath">
+    <body>
+      <trans-unit id="Menu_File" resname="Menu_File"><source>File</source><target>ファイル</target></trans-unit>
+      <trans-unit id="Menu_View" resname="Menu_View"><source>View</source><target>表示</target></trans-unit>
+      <trans-unit id="Menu_Help" resname="Menu_Help"><source>Help</source><target>ヘルプ</target></trans-unit>
+      <trans-unit id="Menu_ExportAudit" resname="Menu_ExportAudit"><source>Export audit register...</source><target>監査台帳を書き出す...</target></trans-unit>
+      <trans-unit id="Menu_Dashboard" resname="Menu_Dashboard"><source>Dashboard</source><target>ダッシュボード</target></trans-unit>
+      <trans-unit id="Menu_Applications" resname="Menu_Applications"><source>Applications</source><target>申請</target></trans-unit>
+      <trans-unit id="Menu_Agreements" resname="Menu_Agreements"><source>Agreements</source><target>契約</target></trans-unit>
+      <trans-unit id="Menu_Payments" resname="Menu_Payments"><source>Payments</source><target>支払</target></trans-unit>
+      <trans-unit id="Menu_Preferences" resname="Menu_Preferences"><source>Preferences...</source><target>設定...</target></trans-unit>
+      <trans-unit id="Menu_Walkthrough" resname="Menu_Walkthrough"><source>Guided walkthrough</source><target>ガイド付きツアー</target></trans-unit>
+      <trans-unit id="Menu_About" resname="Menu_About"><source>About GrantPath</source><target>GrantPathについて</target></trans-unit>
+      <trans-unit id="App_Subtitle" resname="App_Subtitle"><source>Grant accountability, without blind spots</source><target>助成金の説明責任を、死角なく</target></trans-unit>
+      <trans-unit id="Nav_Dashboard" resname="Nav_Dashboard"><source>Accountability cockpit</source><target>アカウンタビリティ</target></trans-unit>
+      <trans-unit id="Nav_Applications" resname="Nav_Applications"><source>Applications</source><target>申請</target></trans-unit>
+      <trans-unit id="Nav_Agreements" resname="Nav_Agreements"><source>Agreements</source><target>契約</target></trans-unit>
+      <trans-unit id="Nav_Payments" resname="Nav_Payments"><source>Payment controls</source><target>支払管理</target></trans-unit>
+      <trans-unit id="Nav_Audit" resname="Nav_Audit"><source>Audit trail</source><target>監査証跡</target></trans-unit>
+      <trans-unit id="Dashboard_Eyebrow" resname="Dashboard_Eyebrow"><source>COMMUNITY RESILIENCE FUND 2027</source><target>コミュニティ・レジリエンス基金 2027</target></trans-unit>
+      <trans-unit id="Dashboard_Description" resname="Dashboard_Description"><source>Follow every decision from eligibility to acquittal.</source><target>適格性審査から精算まで、すべての判断を追跡します。</target></trans-unit>
+      <trans-unit id="Dashboard_Search" resname="Dashboard_Search"><source>Search applications, organisations, or references</source><target>申請、団体、参照番号を検索</target></trans-unit>
+      <trans-unit id="Dashboard_Budget" resname="Dashboard_Budget"><source>Round budget</source><target>募集予算</target></trans-unit>
+      <trans-unit id="Dashboard_Committed" resname="Dashboard_Committed"><source>Committed</source><target>確約済み</target></trans-unit>
+      <trans-unit id="Dashboard_Eligible" resname="Dashboard_Eligible"><source>Eligible</source><target>適格</target></trans-unit>
+      <trans-unit id="Dashboard_Blocked" resname="Dashboard_Blocked"><source>Blocked payments</source><target>保留中の支払</target></trans-unit>
+      <trans-unit id="Dashboard_Register" resname="Dashboard_Register"><source>Operational register</source><target>運用台帳</target></trans-unit>
+      <trans-unit id="Dashboard_Inspector" resname="Dashboard_Inspector"><source>Decision inspector</source><target>判断インスペクター</target></trans-unit>
+      <trans-unit id="Dashboard_Exceptions" resname="Dashboard_Exceptions"><source>Exceptions requiring attention</source><target>対応が必要な例外</target></trans-unit>
+      <trans-unit id="Dashboard_Activity" resname="Dashboard_Activity"><source>Recent accountability events</source><target>最近の説明責任イベント</target></trans-unit>
+    </body>
+  </file>
+</xliff>
+

@@ -1,0 +1,22 @@
+{
+  "Domain Classes": {},
+  "Application Services": {},
+  "Data Classes": {},
+  "Forms": {},
+  "Tests": {},
+  "Default Folder": {
+    "groups": [
+      "Domain Classes",
+      "Application Services",
+      "Data Classes",
+      "Forms",
+      "Tests",
+      "Default Project Methods",
+      "Default Tables"
+    ]
+  },
+  "Default Project Methods": {},
+  "Default Tables": {},
+  "trash": {}
+}
+

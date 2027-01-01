@@ -1,0 +1,45 @@
+{
+  "$4d": {"version": "1", "kind": "form"},
+  "windowSizingX": "fixed",
+  "windowSizingY": "fixed",
+  "windowMinWidth": 559,
+  "windowMinHeight": 760,
+  "windowMaxWidth": 559,
+  "windowMaxHeight": 760,
+  "rightMargin": 18,
+  "bottomMargin": 18,
+  "events": ["onPrintingDetail"],
+  "windowTitle": "Panel Decision",
+  "destination": "detailPrinter",
+  "markerHeader": 0,
+  "markerBody": 760,
+  "method": "method.4dm",
+  "pages": [
+    {"objects": {}},
+    {
+      "objects": {
+        "Band": {"type": "rectangle", "left": 0, "top": 0, "width": 559, "height": 96, "fill": "#0B2532", "borderStyle": "none"},
+        "Brand": {"type": "text", "left": 28, "top": 22, "width": 170, "height": 26, "text": "GRANTPATH", "stroke": "#FFFFFF", "fontSize": 18, "fontWeight": "bold"},
+        "DocTitle": {"type": "input", "left": 28, "top": 50, "width": 330, "height": 28, "dataSource": "Form.documentTitle", "stroke": "#D7EBEF", "fontSize": 15, "enterable": false, "borderStyle": "none"},
+        "DocNumber": {"type": "input", "left": 375, "top": 28, "width": 156, "height": 24, "dataSource": "Form.documentNumber", "stroke": "#FFFFFF", "fontSize": 11, "textAlign": "right", "enterable": false, "borderStyle": "none"},
+        "ProjectLabel": {"type": "text", "left": 28, "top": 130, "width": 110, "height": 18, "text": "PROJECT", "class": "eyebrow"},
+        "Project": {"type": "input", "left": 28, "top": 154, "width": 503, "height": 44, "dataSource": "Form.projectTitle", "class": "pageTitle", "fontSize": 22, "enterable": false, "borderStyle": "none", "multiline": true},
+        "OrganisationLabel": {"type": "text", "left": 28, "top": 218, "width": 110, "height": 18, "text": "APPLICANT", "class": "eyebrow"},
+        "Organisation": {"type": "input", "left": 28, "top": 242, "width": 503, "height": 28, "dataSource": "Form.organisation", "class": "sectionTitle", "enterable": false, "borderStyle": "none"},
+        "DecisionCard": {"type": "rectangle", "left": 28, "top": 302, "width": 503, "height": 132, "class": "card"},
+        "RankLabel": {"type": "text", "left": 50, "top": 328, "width": 90, "height": 18, "text": "PANEL RANK", "class": "metricLabel"},
+        "Rank": {"type": "input", "left": 50, "top": 352, "width": 90, "height": 34, "dataSource": "Form.rank", "class": "metricValue", "textAlign": "left", "enterable": false, "borderStyle": "none"},
+        "DecisionLabel": {"type": "text", "left": 188, "top": 328, "width": 110, "height": 18, "text": "DECISION", "class": "metricLabel"},
+        "Decision": {"type": "input", "left": 188, "top": 352, "width": 130, "height": 34, "dataSource": "Form.decision", "class": "sectionTitle", "enterable": false, "borderStyle": "none"},
+        "AmountLabel": {"type": "text", "left": 354, "top": 328, "width": 140, "height": 18, "text": "APPROVED AMOUNT", "class": "metricLabel"},
+        "Amount": {"type": "input", "left": 354, "top": 352, "width": 150, "height": 34, "dataSource": "Form.approvedAmount", "format": "£###,###,##0", "class": "metricValue", "enterable": false, "borderStyle": "none"},
+        "ConditionsLabel": {"type": "text", "left": 28, "top": 472, "width": 160, "height": 18, "text": "CONDITIONS", "class": "eyebrow"},
+        "Conditions": {"type": "input", "left": 28, "top": 498, "width": 503, "height": 82, "dataSource": "Form.conditions", "enterable": false, "borderStyle": "none", "multiline": true, "wordwrap": true},
+        "ReasonLabel": {"type": "text", "left": 28, "top": 610, "width": 240, "height": 18, "text": "DEPARTURE FROM RANKING", "class": "eyebrow"},
+        "Reason": {"type": "input", "left": 28, "top": 636, "width": 503, "height": 64, "dataSource": "Form.departureReason", "enterable": false, "borderStyle": "none", "multiline": true, "wordwrap": true},
+        "Footer": {"type": "text", "left": 28, "top": 724, "width": 503, "height": 18, "text": "Civic Futures Foundation • Defensible decisions, preserved at issue", "class": "muted", "textAlign": "center"}
+      }
+    }
+  ]
+}
+

@@ -1,0 +1,10 @@
+{
+	"success": true,
+	"users": 7,
+	"organisations": 8,
+	"applications": 8,
+	"agreements": 1,
+	"agreementVersion": 2,
+	"paymentStatus": "blocked",
+	"auditEvents": 5
+}

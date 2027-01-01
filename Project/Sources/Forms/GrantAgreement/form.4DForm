@@ -1,0 +1,53 @@
+{
+  "$4d": {"version": "1", "kind": "form"},
+  "windowSizingX": "fixed",
+  "windowSizingY": "fixed",
+  "windowMinWidth": 559,
+  "windowMinHeight": 760,
+  "windowMaxWidth": 559,
+  "windowMaxHeight": 760,
+  "rightMargin": 18,
+  "bottomMargin": 18,
+  "events": ["onPrintingDetail"],
+  "windowTitle": "Grant Agreement",
+  "destination": "detailPrinter",
+  "markerHeader": 0,
+  "markerBody": 760,
+  "method": "method.4dm",
+  "pages": [
+    {"objects": {}},
+    {
+      "objects": {
+        "Band": {"type": "rectangle", "left": 0, "top": 0, "width": 559, "height": 106, "fill": "#0B2532", "borderStyle": "none"},
+        "Brand": {"type": "text", "left": 28, "top": 22, "width": 170, "height": 26, "text": "GRANTPATH", "stroke": "#FFFFFF", "fontSize": 18, "fontWeight": "bold"},
+        "DocNumber": {"type": "input", "left": 330, "top": 24, "width": 201, "height": 24, "dataSource": "Form.documentNumber", "stroke": "#FFFFFF", "fontSize": 11, "textAlign": "right", "enterable": false, "borderStyle": "none"},
+        "DocTitle": {"type": "input", "left": 28, "top": 56, "width": 503, "height": 32, "dataSource": "Form.documentTitle", "stroke": "#D7EBEF", "fontSize": 18, "fontWeight": "bold", "enterable": false, "borderStyle": "none"},
+        "OrganisationLabel": {"type": "text", "left": 28, "top": 138, "width": 130, "height": 18, "text": "RECIPIENT", "class": "eyebrow"},
+        "Organisation": {"type": "input", "left": 28, "top": 162, "width": 503, "height": 32, "dataSource": "Form.organisation", "class": "sectionTitle", "enterable": false, "borderStyle": "none"},
+        "ProjectLabel": {"type": "text", "left": 28, "top": 214, "width": 130, "height": 18, "text": "FUNDED PROJECT", "class": "eyebrow"},
+        "Project": {"type": "input", "left": 28, "top": 238, "width": 503, "height": 44, "dataSource": "Form.projectTitle", "class": "pageTitle", "fontSize": 22, "enterable": false, "borderStyle": "none", "multiline": true},
+        "ValueCard": {"type": "rectangle", "left": 28, "top": 314, "width": 503, "height": 116, "class": "card"},
+        "AmountLabel": {"type": "text", "left": 50, "top": 338, "width": 150, "height": 18, "text": "TOTAL AWARD", "class": "metricLabel"},
+        "Amount": {"type": "input", "left": 50, "top": 362, "width": 170, "height": 36, "dataSource": "Form.approvedAmount", "format": "£###,###,##0", "class": "metricValue", "textAlign": "left", "enterable": false, "borderStyle": "none"},
+        "StartLabel": {"type": "text", "left": 278, "top": 338, "width": 100, "height": 18, "text": "START", "class": "metricLabel"},
+        "Start": {"type": "input", "left": 278, "top": 362, "width": 100, "height": 28, "dataSource": "Form.startDate", "format": "DD MMM YYYY", "enterable": false, "borderStyle": "none"},
+        "EndLabel": {"type": "text", "left": 410, "top": 338, "width": 100, "height": 18, "text": "END", "class": "metricLabel"},
+        "End": {"type": "input", "left": 410, "top": 362, "width": 100, "height": 28, "dataSource": "Form.endDate", "format": "DD MMM YYYY", "enterable": false, "borderStyle": "none"},
+        "MilestoneLabel": {"type": "text", "left": 28, "top": 468, "width": 160, "height": 18, "text": "MILESTONE SCHEDULE", "class": "eyebrow"},
+        "Milestones": {
+          "type": "listbox", "left": 28, "top": 494, "width": 503, "height": 156,
+          "listboxType": "collection", "dataSource": "Form.milestones", "rowHeight": "36px", "resizingMode": "legacy", "scrollbarHorizontal": "hidden", "scrollbarVertical": "hidden",
+          "class": "dataGrid",
+          "columns": [
+            {"name": "MilestoneCode", "dataSource": "This.milestoneCode", "width": 92, "minWidth": 82, "truncateMode": "none", "enterable": false, "header": {"text": "Code"}},
+            {"name": "MilestoneTitle", "dataSource": "This.title", "width": 230, "minWidth": 210, "truncateMode": "none", "enterable": false, "header": {"text": "Milestone"}},
+            {"name": "MilestoneDue", "dataSource": "This.dueDate", "width": 86, "minWidth": 82, "truncateMode": "none", "enterable": false, "format": "DD MMM YYYY", "header": {"text": "Due"}},
+            {"name": "MilestoneAmount", "dataSource": "This.paymentAmount", "width": 80, "minWidth": 76, "truncateMode": "none", "enterable": false, "format": "£###,##0", "textAlign": "right", "header": {"text": "Payment"}}
+          ]
+        },
+        "Footer": {"type": "text", "left": 28, "top": 724, "width": 503, "height": 18, "text": "Agreement versions are immutable; approved variations issue a new version.", "class": "muted", "textAlign": "center"}
+      }
+    }
+  ]
+}
+
